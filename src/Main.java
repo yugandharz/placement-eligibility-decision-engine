@@ -1,5 +1,5 @@
 public class Main {
     public static void main(String[] args) {
-        System.out.println("Placement Eligibility Decision Engine");
+        System.out.println("Placement Eligibilty Decision Engine");
     }
 }
